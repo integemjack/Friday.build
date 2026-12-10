@@ -196,198 +196,198 @@
     },
     "remoteProtocol": 1
   },
-  "updatedAt": "2026-12-10T09:08:24Z",
+  "updatedAt": "2026-12-10T12:19:27Z",
   "stable": {
-    "tag": "v2.97.68",
-    "version": "2.97.68",
-    "build": 539,
+    "tag": "v2.97.69",
+    "version": "2.97.69",
+    "build": 540,
     "channel": "stable",
-    "date": "2026-12-10T09:08:24Z",
-    "zip": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-macOS-arm64.zip",
-    "dmg": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-macOS-arm64.dmg",
-    "sha256": "838d5214c45576d78caf203caebabaa0c2bbc21b651f507d795fbd4808d69d4e",
-    "size": 35456285,
-    "notes": "模型库架构表照 llama.cpp b13132 重新生成（Qt + Swift，friday-llm 0.4）：179 → 184，加 minicpm5_moe、raon1、hy_v4_flash、ergo、clef-omni；Qwen4-35B-A3B 架构仍是 qwen4exp，但分词器 qwen4 要 friday-llm 0.4（已发 llm-v0.4.0）才认；补 TestModels",
+    "date": "2026-12-10T12:19:27Z",
+    "zip": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-macOS-arm64.zip",
+    "dmg": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-macOS-arm64.dmg",
+    "sha256": "dda083eea5b77afc6416b280d45d32b321958e2bd34a27b6862ddc9b1f1d9d9a",
+    "size": 35502977,
+    "notes": "模型库下大模型时带上 MTP 草稿（Qt + Swift）：仓库里有 unsloth 的 MTP/mtp-*.gguf 时照 friday-llm 的 draftNear 挑（主模型同目录 / 同目录下的 MTP/ / 上一级的 MTP/，Q8_0 优先），主模型下完再下、下不到只记一笔不算失败，主模型 + 草稿超过内存 85%（friday-llm 不开投机解码）时不下；friday-llm 0",
     "minOS": "26.0",
-    "release": "https://github.com/integemjack/Friday.build/releases/tag/v2.97.68",
-    "source": "e00c824b19c8f78792aea555d785cf7c75a0854a",
+    "release": "https://github.com/integemjack/Friday.build/releases/tag/v2.97.69",
+    "source": "0afc3b516d61fb8ea8a13940537e0e5343696a0d",
     "branch": "main",
     "assets": {
       "macos-arm64": {
-        "name": "Friday-v2.97.68-macOS-arm64.zip",
-        "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-macOS-arm64.zip",
-        "sha256": "838d5214c45576d78caf203caebabaa0c2bbc21b651f507d795fbd4808d69d4e",
-        "size": 35456285,
+        "name": "Friday-v2.97.69-macOS-arm64.zip",
+        "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-macOS-arm64.zip",
+        "sha256": "dda083eea5b77afc6416b280d45d32b321958e2bd34a27b6862ddc9b1f1d9d9a",
+        "size": 35502977,
         "server": {
-          "name": "Friday-v2.97.68-server-macos-arm64.tar.gz",
-          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-server-macos-arm64.tar.gz",
-          "sha256": "1ecc7ba44716c65a5eb1856f6f2ae524f3f26a88985b0a5ff23ecf4c5bfa7cbc",
-          "size": 16784621,
-          "version": "2.97.68",
+          "name": "Friday-v2.97.69-server-macos-arm64.tar.gz",
+          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-server-macos-arm64.tar.gz",
+          "sha256": "b61bf404cbff8c4d1d4ced0f8ed8ff682dc48f35af1345491f28ece7b9f67ad2",
+          "size": 16786581,
+          "version": "2.97.69",
           "protocol": 1
         }
       },
       "windows-x64": {
-        "name": "Friday-v2.97.68-windows-x64.zip",
-        "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-windows-x64.zip",
-        "sha256": "9acf565999aa6925d243aaee440b795f7e77235db8af78b2b46c9e51412113e4",
-        "size": 61155646,
+        "name": "Friday-v2.97.69-windows-x64.zip",
+        "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-windows-x64.zip",
+        "sha256": "c3664fb8451c6e279545832127042a0c12b09aaa030c52ec6da1157a7604ebe9",
+        "size": 61159217,
         "installer": {
-          "name": "Friday-v2.97.68-windows-x64-setup.exe",
-          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-windows-x64-setup.exe",
-          "sha256": "5b76259eec19aba58bafd36c74512387b08dfe6d974f5d2c4fff603af0a8033f",
-          "size": 42492488
+          "name": "Friday-v2.97.69-windows-x64-setup.exe",
+          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-windows-x64-setup.exe",
+          "sha256": "2e9b09c847780725914c76fd865ec6ddc1f2c7c24a31cf73684c04a27e34ff4d",
+          "size": 42502911
         },
         "server": {
-          "name": "Friday-v2.97.68-server-windows-x64.tar.gz",
-          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-server-windows-x64.tar.gz",
-          "sha256": "cbe48d85e6aea838f7384d4ec0b7301adb92ee2466d8f8cb9d012a6059f9cc35",
-          "size": 28223533,
-          "version": "2.97.68",
+          "name": "Friday-v2.97.69-server-windows-x64.tar.gz",
+          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-server-windows-x64.tar.gz",
+          "sha256": "b4da2e519bbad750e98713c42c4ce3576561e31247bb67a555e95a3c73c1d619",
+          "size": 28229893,
+          "version": "2.97.69",
           "protocol": 1
         }
       },
       "linux-x64": {
-        "name": "Friday-v2.97.68-linux-x64.AppImage",
-        "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-linux-x64.AppImage",
-        "sha256": "e597b703217db6bfa1dafc71c693bc670ecfe4a0c79ca24a021a957faa42aae8",
-        "size": 78977528,
+        "name": "Friday-v2.97.69-linux-x64.AppImage",
+        "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-linux-x64.AppImage",
+        "sha256": "1d0d644b515b0611844fac0ece201c48e163f4ad6883da70633cb4cc9e5785f0",
+        "size": 78969336,
         "tarball": {
-          "name": "Friday-v2.97.68-linux-x64.tar.gz",
-          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-linux-x64.tar.gz",
-          "sha256": "319fbe89ed2d9f20acf753fea260ba1ee457cbdbf58112e9d3edde7256c684f1",
-          "size": 86647902
+          "name": "Friday-v2.97.69-linux-x64.tar.gz",
+          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-linux-x64.tar.gz",
+          "sha256": "f16464ebeab378a5fcb333dc18d085e2fd4cc46484e60046b5c4647fadc01174",
+          "size": 86652904
         },
         "deb": {
-          "name": "Friday-v2.97.68-linux-x64.deb",
-          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-linux-x64.deb",
-          "sha256": "e72554350c253463c162d4ff7d0c14a44446232740a386644a7e4b92a8ccea91",
-          "size": 59238704
+          "name": "Friday-v2.97.69-linux-x64.deb",
+          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-linux-x64.deb",
+          "sha256": "cac56cfc873d1727a6ffe541ff23588d8664e9db79a0454341f4246a7ec9ddc9",
+          "size": 59229576
         },
         "server": {
-          "name": "Friday-v2.97.68-server-linux-x64.tar.gz",
-          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-server-linux-x64.tar.gz",
-          "sha256": "2f5b484350a67b760e89674cdfffa64f7bb8f1d94beb074365b13a52e251164c",
-          "size": 49261678,
-          "version": "2.97.68",
+          "name": "Friday-v2.97.69-server-linux-x64.tar.gz",
+          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-server-linux-x64.tar.gz",
+          "sha256": "ec28a83c286e990094c2b0eeb678a2fc9a3ea0368e2ee63af9872f43193b69d6",
+          "size": 49270949,
+          "version": "2.97.69",
           "protocol": 1
         }
       },
       "linux-arm64": {
-        "name": "Friday-v2.97.68-linux-arm64.AppImage",
-        "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-linux-arm64.AppImage",
-        "sha256": "6fe89f069360766823018e2a0912ee72840de5e36f956c80572fdf67ee09e712",
-        "size": 77412872,
+        "name": "Friday-v2.97.69-linux-arm64.AppImage",
+        "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-linux-arm64.AppImage",
+        "sha256": "167b2c7af72ab852a1400e6a59e2452f011a1c0ad52f17f4bb7b1401b7bf3e90",
+        "size": 77425160,
         "tarball": {
-          "name": "Friday-v2.97.68-linux-arm64.tar.gz",
-          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-linux-arm64.tar.gz",
-          "sha256": "ce871ef947ad0d5e88bcf105de4c28539fe70245e593496a26944a0d0ca43da7",
-          "size": 85257895
+          "name": "Friday-v2.97.69-linux-arm64.tar.gz",
+          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-linux-arm64.tar.gz",
+          "sha256": "e9f860a8b6984e93e1c4895584ff2f5db55212fc26609b2bf41e0c1a254f0e9a",
+          "size": 85274350
         },
         "deb": {
-          "name": "Friday-v2.97.68-linux-arm64.deb",
-          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-linux-arm64.deb",
-          "sha256": "34a3a0dbc2e5f75652172e2341ed9b4fd8839ca0d3b2d8aacd62b61f85b8065d",
-          "size": 55834212
+          "name": "Friday-v2.97.69-linux-arm64.deb",
+          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-linux-arm64.deb",
+          "sha256": "15c1e9861ffb083aeb2194256b24dbe5e21011b55d28d8c9c87be3ee6e83f025",
+          "size": 55830064
         },
         "server": {
-          "name": "Friday-v2.97.68-server-linux-arm64.tar.gz",
-          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-server-linux-arm64.tar.gz",
-          "sha256": "ad44583c770d78208a9eb35d238e90e7be779d0bcd777d286d9659bcde251f27",
-          "size": 47455069,
-          "version": "2.97.68",
+          "name": "Friday-v2.97.69-server-linux-arm64.tar.gz",
+          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-server-linux-arm64.tar.gz",
+          "sha256": "62a5710142a293fe31a8b5ecbf8ea796974f84dc5071694cbcbcd80807733b7b",
+          "size": 47458864,
+          "version": "2.97.69",
           "protocol": 1
         }
       },
       "windows-x64-cuda": {
-        "name": "Friday-v2.97.68-windows-x64-upgrade-cuda.zip",
-        "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-windows-x64-upgrade-cuda.zip",
-        "sha256": "203d309752bb5647c299c9729d99989cd10268cb93f2513bc1977fef32ee47d5",
-        "size": 63644320,
+        "name": "Friday-v2.97.69-windows-x64-upgrade-cuda.zip",
+        "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-windows-x64-upgrade-cuda.zip",
+        "sha256": "892db4ba6f071644c9c18c7a12c85ccb0952bb74cca8face657c1f42903477bf",
+        "size": 63649023,
         "installer": {
-          "name": "Friday-v2.97.68-windows-x64-setup.exe",
-          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-windows-x64-setup.exe",
-          "sha256": "5b76259eec19aba58bafd36c74512387b08dfe6d974f5d2c4fff603af0a8033f",
-          "size": 42492488
+          "name": "Friday-v2.97.69-windows-x64-setup.exe",
+          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-windows-x64-setup.exe",
+          "sha256": "2e9b09c847780725914c76fd865ec6ddc1f2c7c24a31cf73684c04a27e34ff4d",
+          "size": 42502911
         },
         "server": {
-          "name": "Friday-v2.97.68-server-windows-x64.tar.gz",
-          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-server-windows-x64.tar.gz",
-          "sha256": "cbe48d85e6aea838f7384d4ec0b7301adb92ee2466d8f8cb9d012a6059f9cc35",
-          "size": 28223533,
-          "version": "2.97.68",
+          "name": "Friday-v2.97.69-server-windows-x64.tar.gz",
+          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-server-windows-x64.tar.gz",
+          "sha256": "b4da2e519bbad750e98713c42c4ce3576561e31247bb67a555e95a3c73c1d619",
+          "size": 28229893,
+          "version": "2.97.69",
           "protocol": 1
         }
       },
       "linux-x64-cuda": {
-        "name": "Friday-v2.97.68-linux-x64.AppImage",
-        "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-linux-x64.AppImage",
-        "sha256": "e597b703217db6bfa1dafc71c693bc670ecfe4a0c79ca24a021a957faa42aae8",
-        "size": 78977528,
+        "name": "Friday-v2.97.69-linux-x64.AppImage",
+        "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-linux-x64.AppImage",
+        "sha256": "1d0d644b515b0611844fac0ece201c48e163f4ad6883da70633cb4cc9e5785f0",
+        "size": 78969336,
         "tarball": {
-          "name": "Friday-v2.97.68-linux-x64-upgrade-cuda.tar.gz",
-          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-linux-x64-upgrade-cuda.tar.gz",
-          "sha256": "3ec865c46842e7a4b0f4129baf5392ec77af278cf8ecc08be6b9d5a2a6e82e23",
-          "size": 86695205
+          "name": "Friday-v2.97.69-linux-x64-upgrade-cuda.tar.gz",
+          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-linux-x64-upgrade-cuda.tar.gz",
+          "sha256": "1918695c620e91219f1ddd1995e9bf39f04cdf4d2f9c92bc34ce59164d84122e",
+          "size": 86691979
         },
         "deb": {
-          "name": "Friday-v2.97.68-linux-x64.deb",
-          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-linux-x64.deb",
-          "sha256": "e72554350c253463c162d4ff7d0c14a44446232740a386644a7e4b92a8ccea91",
-          "size": 59238704
+          "name": "Friday-v2.97.69-linux-x64.deb",
+          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-linux-x64.deb",
+          "sha256": "cac56cfc873d1727a6ffe541ff23588d8664e9db79a0454341f4246a7ec9ddc9",
+          "size": 59229576
         },
         "server": {
-          "name": "Friday-v2.97.68-server-linux-x64.tar.gz",
-          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-server-linux-x64.tar.gz",
-          "sha256": "2f5b484350a67b760e89674cdfffa64f7bb8f1d94beb074365b13a52e251164c",
-          "size": 49261678,
-          "version": "2.97.68",
+          "name": "Friday-v2.97.69-server-linux-x64.tar.gz",
+          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-server-linux-x64.tar.gz",
+          "sha256": "ec28a83c286e990094c2b0eeb678a2fc9a3ea0368e2ee63af9872f43193b69d6",
+          "size": 49270949,
+          "version": "2.97.69",
           "protocol": 1
         }
       },
       "windows-x64-vulkan": {
-        "name": "Friday-v2.97.68-windows-x64-upgrade-vulkan.zip",
-        "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-windows-x64-upgrade-vulkan.zip",
-        "sha256": "d53d7520f83d3b6adba24891c02c02bdf4dc93ad778e19f717872d042e2cd53c",
-        "size": 63644322,
+        "name": "Friday-v2.97.69-windows-x64-upgrade-vulkan.zip",
+        "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-windows-x64-upgrade-vulkan.zip",
+        "sha256": "d26259a0044688608bbb09a1fadf23db6a3995275735ea150a1d0f844bc1b4b0",
+        "size": 63649025,
         "installer": {
-          "name": "Friday-v2.97.68-windows-x64-setup.exe",
-          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-windows-x64-setup.exe",
-          "sha256": "5b76259eec19aba58bafd36c74512387b08dfe6d974f5d2c4fff603af0a8033f",
-          "size": 42492488
+          "name": "Friday-v2.97.69-windows-x64-setup.exe",
+          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-windows-x64-setup.exe",
+          "sha256": "2e9b09c847780725914c76fd865ec6ddc1f2c7c24a31cf73684c04a27e34ff4d",
+          "size": 42502911
         },
         "server": {
-          "name": "Friday-v2.97.68-server-windows-x64.tar.gz",
-          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-server-windows-x64.tar.gz",
-          "sha256": "cbe48d85e6aea838f7384d4ec0b7301adb92ee2466d8f8cb9d012a6059f9cc35",
-          "size": 28223533,
-          "version": "2.97.68",
+          "name": "Friday-v2.97.69-server-windows-x64.tar.gz",
+          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-server-windows-x64.tar.gz",
+          "sha256": "b4da2e519bbad750e98713c42c4ce3576561e31247bb67a555e95a3c73c1d619",
+          "size": 28229893,
+          "version": "2.97.69",
           "protocol": 1
         }
       },
       "linux-x64-vulkan": {
-        "name": "Friday-v2.97.68-linux-x64.AppImage",
-        "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-linux-x64.AppImage",
-        "sha256": "e597b703217db6bfa1dafc71c693bc670ecfe4a0c79ca24a021a957faa42aae8",
-        "size": 78977528,
+        "name": "Friday-v2.97.69-linux-x64.AppImage",
+        "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-linux-x64.AppImage",
+        "sha256": "1d0d644b515b0611844fac0ece201c48e163f4ad6883da70633cb4cc9e5785f0",
+        "size": 78969336,
         "tarball": {
-          "name": "Friday-v2.97.68-linux-x64-upgrade-vulkan.tar.gz",
-          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-linux-x64-upgrade-vulkan.tar.gz",
-          "sha256": "6bc4f6cfb3d77525735557d1a57d762d560dde7d15154c1f91d6675384f625ed",
-          "size": 86695200
+          "name": "Friday-v2.97.69-linux-x64-upgrade-vulkan.tar.gz",
+          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-linux-x64-upgrade-vulkan.tar.gz",
+          "sha256": "23d13d12adf8601c3704258456499d90f70ed23da4630bc351b9594acd2095c6",
+          "size": 86691975
         },
         "deb": {
-          "name": "Friday-v2.97.68-linux-x64.deb",
-          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-linux-x64.deb",
-          "sha256": "e72554350c253463c162d4ff7d0c14a44446232740a386644a7e4b92a8ccea91",
-          "size": 59238704
+          "name": "Friday-v2.97.69-linux-x64.deb",
+          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-linux-x64.deb",
+          "sha256": "cac56cfc873d1727a6ffe541ff23588d8664e9db79a0454341f4246a7ec9ddc9",
+          "size": 59229576
         },
         "server": {
-          "name": "Friday-v2.97.68-server-linux-x64.tar.gz",
-          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.68/Friday-v2.97.68-server-linux-x64.tar.gz",
-          "sha256": "2f5b484350a67b760e89674cdfffa64f7bb8f1d94beb074365b13a52e251164c",
-          "size": 49261678,
-          "version": "2.97.68",
+          "name": "Friday-v2.97.69-server-linux-x64.tar.gz",
+          "url": "https://github.com/integemjack/Friday.build/releases/download/v2.97.69/Friday-v2.97.69-server-linux-x64.tar.gz",
+          "sha256": "ec28a83c286e990094c2b0eeb678a2fc9a3ea0368e2ee63af9872f43193b69d6",
+          "size": 49270949,
+          "version": "2.97.69",
           "protocol": 1
         }
       }
