@@ -4,6 +4,7 @@ name: Retry jobs that got no runner
 # （注释「The job was not acquired by Runner of type hosted even after multiple attempts」），整次打包失败、不发布。
 # 这里在构建运行结束后检查：有 job 是这样没分到机器的，就 `gh run rerun --failed` 只重跑失败的几项（版本号不变，
 # 成功的平台沿用原结果），等它跑完再看，最多重试到第 MAX_ATTEMPTS 次。真的编译 / 测试失败、手动取消的不重试。
+# 一次要排 15–30 分钟；2026-12 起机器常常几小时都缺，4 次不够，给到 12 次。
 
 on:
   workflow_run:
@@ -29,7 +30,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       REPO: ${{ github.repository }}
       RUN_ID: ${{ github.event.workflow_run.id }}
-      MAX_ATTEMPTS: "4"
+      MAX_ATTEMPTS: "12"
     steps:
       - name: Rerun failed jobs while the cause is "no runner"
         shell: bash
